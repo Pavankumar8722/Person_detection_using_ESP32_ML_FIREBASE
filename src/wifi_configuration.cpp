@@ -4,9 +4,9 @@
 const char* ssid = "";
 const char* password = "";
 
-IPAddress local_IP(192, 168, 1, 5);   
-IPAddress gateway(192, 168, 1, 20);
-IPAddress subnet(255, 255, 255, 0);
+IPAddress local_IP(0,0,0,0);   
+IPAddress gateway(0,0,0,0);
+IPAddress subnet(0,0,0,0);
 
 void ConfigureWiFi()
  {
